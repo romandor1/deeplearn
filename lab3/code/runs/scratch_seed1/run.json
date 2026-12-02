@@ -80,8 +80,8 @@
     ]
   },
   "git": {
-    "commit": "000a43d6528f463891d28b40f153f75690a8435e",
-    "uncommitted_changes": true
+    "commit": "9eb115aa17f50771c56eb960dc766914bb1bade5",
+    "uncommitted_changes": false
   },
   "split_sha256": "8407b14dde8eca5816a9f3e34347be54ea19c4a9a35163cb2bf7507a045279d9",
   "versions": {
@@ -96,46 +96,46 @@
   "epochs": [
     {
       "epoch": 1,
-      "train_loss": 1.6742125940322876,
-      "val_macro_f1": 0.319248902098654
+      "train_loss": 1.710557230313619,
+      "val_macro_f1": 0.3332387521879036
     },
     {
       "epoch": 2,
-      "train_loss": 1.2154550170898437,
-      "val_macro_f1": 0.3519216192574268
+      "train_loss": 1.223629069328308,
+      "val_macro_f1": 0.368843882530308
     },
     {
       "epoch": 3,
-      "train_loss": 1.133714706103007,
-      "val_macro_f1": 0.5683859524600178
+      "train_loss": 1.1471227391560872,
+      "val_macro_f1": 0.49584569860057415
     },
     {
       "epoch": 4,
-      "train_loss": 1.1291695578893026,
-      "val_macro_f1": 0.5233937586912997
+      "train_loss": 1.121765031814575,
+      "val_macro_f1": 0.5314398963916195
     },
     {
       "epoch": 5,
-      "train_loss": 1.0864420859018962,
-      "val_macro_f1": 0.3523252839766337
+      "train_loss": 1.0620374743143717,
+      "val_macro_f1": 0.40100722329663147
     },
     {
       "epoch": 6,
-      "train_loss": 1.0530320771535238,
-      "val_macro_f1": 0.5522387469771154
+      "train_loss": 1.0598746164639792,
+      "val_macro_f1": 0.5221474499815019
     },
     {
       "epoch": 7,
-      "train_loss": 1.0140853373209635,
-      "val_macro_f1": 0.6230115684623106
+      "train_loss": 1.035182647705078,
+      "val_macro_f1": 0.5239554238051821
     },
     {
       "epoch": 8,
-      "train_loss": 0.9160454940795898,
-      "val_macro_f1": 0.5707319598661055
+      "train_loss": 0.9572893937428792,
+      "val_macro_f1": 0.6041892219050492
     }
   ],
-  "val_macro_f1_final": 0.5707319598661055,
-  "train_loss_final": 0.9160454940795898,
-  "train_time_s": 68.47301660000812
+  "val_macro_f1_final": 0.6041892219050492,
+  "train_loss_final": 0.9572893937428792,
+  "train_time_s": 51.739267700118944
 }

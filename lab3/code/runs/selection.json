@@ -1,12 +1,12 @@
 {
   "mean_val_macro_f1_by_regime": {
-    "scratch": 0.5707319598661055,
+    "scratch": 0.6041892219050492,
     "frozen": 0.8837912290195568,
-    "unfreeze": 0.8889077020494002
+    "unfreeze": 0.8872740390316253
   },
   "selected_regime": "unfreeze",
   "selected_seed": 2,
-  "selected_val_macro_f1": 0.9024067425712539,
+  "selected_val_macro_f1": 0.8961260663186251,
   "model_file": "lab3_model.pt",
-  "model_file_sha256": "9cb37b390ddb4ba839e137310ed83fb71147b3746383fa08671b2569745dc9d6"
+  "model_file_sha256": "77a3d16bbe945ad3ce62f3b23fe35388c3d41741dcc7b8d7332a2c72bcf03c88"
 }

@@ -19,7 +19,7 @@
     ],
     "train_transform": "Compose(\n    RandomResizedCrop(size=(160, 160), scale=(0.7, 1.0), ratio=(0.75, 1.3333), interpolation=bilinear, antialias=True)\n    RandomHorizontalFlip(p=0.5)\n    ToTensor()\n    Normalize(mean=(0.485, 0.456, 0.406), std=(0.229, 0.224, 0.225))\n)",
     "eval_transform": "Compose(\n    Resize(size=(160, 160), interpolation=bilinear, max_size=None, antialias=True)\n    ToTensor()\n    Normalize(mean=(0.485, 0.456, 0.406), std=(0.229, 0.224, 0.225))\n)",
-    "weights": "local file: ..\\resnet18-f37072fd.pth",
+    "weights": "ResNet18_Weights.IMAGENET1K_V1",
     "fc": "torch.nn.Linear(512, 6), стандартна ініціалізація",
     "trainable_modules": "fc",
     "eval_modules_during_training": [
@@ -87,8 +87,8 @@
     ]
   },
   "git": {
-    "commit": "000a43d6528f463891d28b40f153f75690a8435e",
-    "uncommitted_changes": true
+    "commit": "9eb115aa17f50771c56eb960dc766914bb1bade5",
+    "uncommitted_changes": false
   },
   "split_sha256": "8407b14dde8eca5816a9f3e34347be54ea19c4a9a35163cb2bf7507a045279d9",
   "versions": {
@@ -144,5 +144,5 @@
   ],
   "val_macro_f1_final": 0.8813500703928338,
   "train_loss_final": 0.18486599882443747,
-  "train_time_s": 52.506641200045124
+  "train_time_s": 41.74982499994803
 }

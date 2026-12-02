@@ -225,9 +225,9 @@
       "losses": [
         2.2069036960601807,
         1.3771902322769165,
-        1.459352970123291,
-        0.9189535975456238,
-        0.5464872717857361
+        1.4593579769134521,
+        0.9189455509185791,
+        0.5463842153549194
       ],
       "modules": [
         {
@@ -281,7 +281,7 @@
     }
   },
   "all_checks_passed": true,
-  "bn_prediction_sha256": "2ccf0e9cbc52dc07dc5b709cdb93f4ebf74e520512b48aa05c1f5e96ee2beac9",
+  "bn_prediction_sha256": "e15a296802fc17ca10a9cccecaf7f876fde8853a0d6fbe3c733a59508d08c9c8",
   "bn_experiment": {
     "regime": "frozen",
     "set_train_mode": false,

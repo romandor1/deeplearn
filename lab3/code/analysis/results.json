@@ -1,45 +1,45 @@
 {
   "split_sha256": "8407b14dde8eca5816a9f3e34347be54ea19c4a9a35163cb2bf7507a045279d9",
   "effects": {
-    "F_scratch": 0.5707319598661055,
+    "F_scratch": 0.6041892219050492,
     "F_frozen_mean": 0.8837912290195568,
-    "F_unfreeze_mean": 0.8889077020494002,
+    "F_unfreeze_mean": 0.8872740390316253,
     "R_frozen": 0.005067191101617796,
-    "R_unfreeze": 0.027166505498988802,
-    "R": 0.027166505498988802,
-    "delta_pre": 0.3130592691534513,
-    "delta_unf": 0.005116473029843416,
-    "delta_total": 0.3181757421832947,
+    "R_unfreeze": 0.01774668974060445,
+    "R": 0.01774668974060445,
+    "delta_pre": 0.27960200711450756,
+    "delta_unf": 0.0034828100120685157,
+    "delta_total": 0.28308481712657607,
     "verdict_pre": "вартий перевірки, але не доведений (напрям: збільшення macro-F1)",
     "verdict_unf": "не відрізняється від розкиду: результату немає"
   },
   "selection": {
     "regime": "unfreeze",
     "seed": 2,
-    "val_macro_f1": 0.9024067425712539,
+    "val_macro_f1": 0.8961260663186251,
     "matches_model_file": true,
     "choice_decided_by_noise": true
   },
   "val_reproduction": {
-    "class_agreement": 0.9993324432576769,
-    "max_abs_logit_diff": 0.012906074523925781
+    "class_agreement": 1.0,
+    "max_abs_logit_diff": 0.013108253479003906
   },
   "test": {
     "n": 1502,
-    "macro_f1": 0.9075188465916048,
-    "accuracy": 0.9054593874833555,
-    "se_accuracy": 0.007549335519018202,
-    "val_macro_f1_selected": 0.9024067425712539,
-    "test_minus_val": 0.005112104020350894
+    "macro_f1": 0.8943596689417674,
+    "accuracy": 0.892809587217044,
+    "se_accuracy": 0.007982196742780967,
+    "val_macro_f1_selected": 0.8961260663186251,
+    "test_minus_val": -0.0017663973768576868
   },
   "confusion_matrix": [
     [
-      195,
+      181,
       0,
-      1,
+      0,
+      3,
       2,
-      2,
-      19
+      33
     ],
     [
       0,
@@ -52,34 +52,34 @@
     [
       1,
       0,
-      225,
-      40,
-      11,
+      218,
+      45,
+      13,
       0
     ],
     [
       0,
       0,
-      30,
+      29,
       226,
-      5,
-      2
+      7,
+      1
     ],
     [
       1,
       0,
-      3,
-      4,
+      2,
+      5,
       246,
       1
     ],
     [
-      16,
-      0,
+      10,
       1,
+      2,
       0,
-      0,
-      234
+      2,
+      236
     ]
   ],
   "errors": [
@@ -87,36 +87,36 @@
       "file": "20179.jpg",
       "true": "glacier",
       "pred": "mountain",
-      "prob": 0.8283,
-      "count": 40
-    },
-    {
-      "file": "20093.jpg",
-      "true": "mountain",
-      "pred": "glacier",
-      "prob": 0.515,
-      "count": 30
+      "prob": 0.8354,
+      "count": 45
     },
     {
       "file": "20083.jpg",
       "true": "buildings",
       "pred": "street",
-      "prob": 0.6224,
-      "count": 19
+      "prob": 0.9764,
+      "count": 33
     },
     {
-      "file": "20234.jpg",
-      "true": "street",
-      "pred": "buildings",
-      "prob": 0.9921,
-      "count": 16
+      "file": "20116.jpg",
+      "true": "mountain",
+      "pred": "glacier",
+      "prob": 0.6485,
+      "count": 29
     },
     {
       "file": "20243.jpg",
       "true": "glacier",
       "pred": "sea",
-      "prob": 0.916,
-      "count": 11
+      "prob": 0.7434,
+      "count": 13
+    },
+    {
+      "file": "20234.jpg",
+      "true": "street",
+      "pred": "buildings",
+      "prob": 0.756,
+      "count": 10
     }
   ]
 }
