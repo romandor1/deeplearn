@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+weights/
+runs_debug/
+checks_debug/
+analysis_debug/
+debug_*/
+fake_data/
+# lab3_model.pt і split.csv комітяться навмисно

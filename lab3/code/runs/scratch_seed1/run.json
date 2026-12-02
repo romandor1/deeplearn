@@ -1,0 +1,141 @@
+{
+  "run": "scratch_seed1",
+  "regime": "scratch",
+  "seed": 1,
+  "debug": false,
+  "settings": {
+    "epochs": 8,
+    "optimizer_steps_expected": 304,
+    "img_size": 160,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "train_transform": "Compose(\n    RandomResizedCrop(size=(160, 160), scale=(0.7, 1.0), ratio=(0.75, 1.3333), interpolation=bilinear, antialias=True)\n    RandomHorizontalFlip(p=0.5)\n    ToTensor()\n    Normalize(mean=(0.485, 0.456, 0.406), std=(0.229, 0.224, 0.225))\n)",
+    "eval_transform": "Compose(\n    Resize(size=(160, 160), interpolation=bilinear, max_size=None, antialias=True)\n    ToTensor()\n    Normalize(mean=(0.485, 0.456, 0.406), std=(0.229, 0.224, 0.225))\n)",
+    "weights": "none (random init)",
+    "fc": "torch.nn.Linear(512, 6), стандартна ініціалізація",
+    "trainable_modules": "all",
+    "eval_modules_during_training": [],
+    "optimizer": "torch.optim.AdamW",
+    "weight_decay": 0.0001,
+    "lr_head": 0.003,
+    "lr_layer4": null,
+    "optimizer_param_groups": [
+      {
+        "name": "all",
+        "n_params": 11179590,
+        "lr": 0.003,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 0.0001,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": null,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "decoupled_weight_decay": true
+      }
+    ],
+    "loss": "CrossEntropyLoss() (mean)",
+    "bn_momentum": 0.1,
+    "bn_eps": 1e-05,
+    "train_loader": {
+      "batch_size": 32,
+      "shuffle": true,
+      "drop_last": false,
+      "num_workers": 0,
+      "generator": null,
+      "sampler": null
+    },
+    "eval_loader": {
+      "batch_size": 64,
+      "shuffle": false,
+      "num_workers": 0
+    },
+    "lr_scheduler": null,
+    "grad_clip": null,
+    "amp": false,
+    "label_smoothing": 0.0,
+    "class_weights": null,
+    "early_stopping": false,
+    "checkpoint_selection": false,
+    "classes": [
+      "buildings",
+      "forest",
+      "glacier",
+      "mountain",
+      "sea",
+      "street"
+    ]
+  },
+  "git": {
+    "commit": "000a43d6528f463891d28b40f153f75690a8435e",
+    "uncommitted_changes": true
+  },
+  "split_sha256": "8407b14dde8eca5816a9f3e34347be54ea19c4a9a35163cb2bf7507a045279d9",
+  "versions": {
+    "python": "3.12.5",
+    "torch": "2.15.0+cu132",
+    "torchvision": "0.29.2+cu132",
+    "numpy": "2.5.3",
+    "scikit_learn": "1.9.1",
+    "os": "Windows-11-10.0.26100-SP0"
+  },
+  "device": "cuda: NVIDIA GeForce RTX 3050 Laptop GPU",
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 1.6742125940322876,
+      "val_macro_f1": 0.319248902098654
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.2154550170898437,
+      "val_macro_f1": 0.3519216192574268
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.133714706103007,
+      "val_macro_f1": 0.5683859524600178
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.1291695578893026,
+      "val_macro_f1": 0.5233937586912997
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.0864420859018962,
+      "val_macro_f1": 0.3523252839766337
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.0530320771535238,
+      "val_macro_f1": 0.5522387469771154
+    },
+    {
+      "epoch": 7,
+      "train_loss": 1.0140853373209635,
+      "val_macro_f1": 0.6230115684623106
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.9160454940795898,
+      "val_macro_f1": 0.5707319598661055
+    }
+  ],
+  "val_macro_f1_final": 0.5707319598661055,
+  "train_loss_final": 0.9160454940795898,
+  "train_time_s": 68.47301660000812
+}

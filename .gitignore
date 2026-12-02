@@ -1,0 +1,12 @@
+# Набір даних і великі файли, що не входять у здачу
+seg_train/
+seg_test/
+seg_pred/
+*.pth
+lab3/code/weights/
+lab3/code/INSTRUCTIONS.md
+*.onnx
+# Службове
+.venv/
+__pycache__/
+*.pyc

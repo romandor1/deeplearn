@@ -1,0 +1,345 @@
+{
+  "split": {
+    "all_match": true,
+    "no_overlap": true,
+    "overlap_sizes": {
+      "train&validation": 0,
+      "train&test": 0,
+      "validation&test": 0
+    },
+    "table_markdown": "| Клас | train | validation | test |\n|---|---|---|---|\n| buildings | 200 / 1 996 761 ✓ | 218 / 4 837 323 ✓ | 219 / 4 837 559 ✓ |\n| forest | 200 / 2 032 625 ✓ | 237 / 5 276 962 ✓ | 237 / 5 291 326 ✓ |\n| glacier | 200 / 2 183 923 ✓ | 276 / 6 135 652 ✓ | 277 / 6 157 250 ✓ |\n| mountain | 200 / 1 950 345 ✓ | 262 / 5 789 535 ✓ | 263 / 5 849 765 ✓ |\n| sea | 200 / 1 987 613 ✓ | 255 / 5 655 068 ✓ | 255 / 5 668 011 ✓ |\n| street | 200 / 1 841 817 ✓ | 250 / 5 541 845 ✓ | 251 / 5 547 533 ✓ |\n| Разом | 1200 / 11 993 084 ✓ | 1498 / 33 236 385 ✓ | 1502 / 33 351 444 ✓ |",
+    "cells": {
+      "buildings|train": [
+        200,
+        1996761
+      ],
+      "forest|train": [
+        200,
+        2032625
+      ],
+      "glacier|train": [
+        200,
+        2183923
+      ],
+      "mountain|train": [
+        200,
+        1950345
+      ],
+      "sea|train": [
+        200,
+        1987613
+      ],
+      "street|train": [
+        200,
+        1841817
+      ],
+      "buildings|validation": [
+        218,
+        4837323
+      ],
+      "forest|validation": [
+        237,
+        5276962
+      ],
+      "glacier|validation": [
+        276,
+        6135652
+      ],
+      "mountain|validation": [
+        262,
+        5789535
+      ],
+      "sea|validation": [
+        255,
+        5655068
+      ],
+      "street|validation": [
+        250,
+        5541845
+      ],
+      "buildings|test": [
+        219,
+        4837559
+      ],
+      "forest|test": [
+        237,
+        5291326
+      ],
+      "glacier|test": [
+        277,
+        6157250
+      ],
+      "mountain|test": [
+        263,
+        5849765
+      ],
+      "sea|test": [
+        255,
+        5668011
+      ],
+      "street|test": [
+        251,
+        5547533
+      ]
+    },
+    "totals": {
+      "train": [
+        1200,
+        11993084
+      ],
+      "validation": [
+        1498,
+        33236385
+      ],
+      "test": [
+        1502,
+        33351444
+      ]
+    }
+  },
+  "initial_loss": {
+    "ln6": 1.791759469228055,
+    "scratch": {
+      "L0": 2.1345720291137695,
+      "diff_from_ln6": 0.3428125598857146
+    },
+    "frozen": {
+      "L0": 2.2153737545013428,
+      "diff_from_ln6": 0.4236142852732878
+    }
+  },
+  "parameters": {
+    "scratch": {
+      "total": 11179590,
+      "trainable": 11179590,
+      "groups": [
+        {
+          "name": "all",
+          "params": 11179590,
+          "lr": 0.003,
+          "weight_decay": 0.0001
+        }
+      ],
+      "frozen_params_in_optimizer": 0,
+      "matches_expected": true
+    },
+    "frozen": {
+      "total": 11179590,
+      "trainable": 3078,
+      "groups": [
+        {
+          "name": "fc",
+          "params": 3078,
+          "lr": 0.003,
+          "weight_decay": 0.0001
+        }
+      ],
+      "frozen_params_in_optimizer": 0,
+      "matches_expected": true
+    },
+    "unfreeze": {
+      "total": 11179590,
+      "trainable": 8396806,
+      "groups": [
+        {
+          "name": "fc",
+          "params": 3078,
+          "lr": 0.003,
+          "weight_decay": 0.0001
+        },
+        {
+          "name": "layer4",
+          "params": 8393728,
+          "lr": 0.0003,
+          "weight_decay": 0.0001
+        }
+      ],
+      "frozen_params_in_optimizer": 0,
+      "matches_expected": true
+    }
+  },
+  "changes": {
+    "frozen": {
+      "regime": "frozen",
+      "set_train_mode": true,
+      "losses": [
+        2.2153737545013428,
+        1.6835659742355347,
+        1.7929747104644775,
+        1.4497292041778564,
+        1.2068758010864258
+      ],
+      "modules": [
+        {
+          "module": "conv1",
+          "params_changed": false,
+          "bn_stats_changed": null,
+          "matches_expected": true
+        },
+        {
+          "module": "bn1",
+          "params_changed": false,
+          "bn_stats_changed": false,
+          "matches_expected": true
+        },
+        {
+          "module": "layer1",
+          "params_changed": false,
+          "bn_stats_changed": false,
+          "matches_expected": true
+        },
+        {
+          "module": "layer2",
+          "params_changed": false,
+          "bn_stats_changed": false,
+          "matches_expected": true
+        },
+        {
+          "module": "layer3",
+          "params_changed": false,
+          "bn_stats_changed": false,
+          "matches_expected": true
+        },
+        {
+          "module": "layer4",
+          "params_changed": false,
+          "bn_stats_changed": false,
+          "matches_expected": true
+        },
+        {
+          "module": "fc",
+          "params_changed": true,
+          "bn_stats_changed": null,
+          "matches_expected": true
+        }
+      ],
+      "all_match_expected": true,
+      "layer1.0.bn1_max_abs_change": {
+        "running_mean": 0.0,
+        "running_var": 0.0
+      }
+    },
+    "unfreeze": {
+      "regime": "unfreeze",
+      "set_train_mode": true,
+      "losses": [
+        2.2069036960601807,
+        1.3771902322769165,
+        1.459352970123291,
+        0.9189535975456238,
+        0.5464872717857361
+      ],
+      "modules": [
+        {
+          "module": "conv1",
+          "params_changed": false,
+          "bn_stats_changed": null,
+          "matches_expected": true
+        },
+        {
+          "module": "bn1",
+          "params_changed": false,
+          "bn_stats_changed": false,
+          "matches_expected": true
+        },
+        {
+          "module": "layer1",
+          "params_changed": false,
+          "bn_stats_changed": false,
+          "matches_expected": true
+        },
+        {
+          "module": "layer2",
+          "params_changed": false,
+          "bn_stats_changed": false,
+          "matches_expected": true
+        },
+        {
+          "module": "layer3",
+          "params_changed": false,
+          "bn_stats_changed": false,
+          "matches_expected": true
+        },
+        {
+          "module": "layer4",
+          "params_changed": true,
+          "bn_stats_changed": true,
+          "matches_expected": true
+        },
+        {
+          "module": "fc",
+          "params_changed": true,
+          "bn_stats_changed": null,
+          "matches_expected": true
+        }
+      ],
+      "all_match_expected": true,
+      "layer1.0.bn1_max_abs_change": {
+        "running_mean": 0.0,
+        "running_var": 0.0
+      }
+    }
+  },
+  "all_checks_passed": true,
+  "bn_prediction_sha256": "2ccf0e9cbc52dc07dc5b709cdb93f4ebf74e520512b48aa05c1f5e96ee2beac9",
+  "bn_experiment": {
+    "regime": "frozen",
+    "set_train_mode": false,
+    "losses": [
+      2.19454026222229,
+      1.7303032875061035,
+      1.990678071975708,
+      1.736376166343689,
+      1.4442172050476074
+    ],
+    "modules": [
+      {
+        "module": "conv1",
+        "params_changed": false,
+        "bn_stats_changed": null,
+        "matches_expected": true
+      },
+      {
+        "module": "bn1",
+        "params_changed": false,
+        "bn_stats_changed": true,
+        "matches_expected": false
+      },
+      {
+        "module": "layer1",
+        "params_changed": false,
+        "bn_stats_changed": true,
+        "matches_expected": false
+      },
+      {
+        "module": "layer2",
+        "params_changed": false,
+        "bn_stats_changed": true,
+        "matches_expected": false
+      },
+      {
+        "module": "layer3",
+        "params_changed": false,
+        "bn_stats_changed": true,
+        "matches_expected": false
+      },
+      {
+        "module": "layer4",
+        "params_changed": false,
+        "bn_stats_changed": true,
+        "matches_expected": false
+      },
+      {
+        "module": "fc",
+        "params_changed": true,
+        "bn_stats_changed": null,
+        "matches_expected": true
+      }
+    ],
+    "all_match_expected": false,
+    "layer1.0.bn1_max_abs_change": {
+      "running_mean": 0.08856797218322754,
+      "running_var": 0.1484278440475464
+    }
+  }
+}

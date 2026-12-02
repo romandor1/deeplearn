@@ -1,0 +1,165 @@
+{
+  "run": "unfreeze_seed2",
+  "regime": "unfreeze",
+  "seed": 2,
+  "debug": false,
+  "settings": {
+    "epochs": 8,
+    "optimizer_steps_expected": 304,
+    "img_size": 160,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "train_transform": "Compose(\n    RandomResizedCrop(size=(160, 160), scale=(0.7, 1.0), ratio=(0.75, 1.3333), interpolation=bilinear, antialias=True)\n    RandomHorizontalFlip(p=0.5)\n    ToTensor()\n    Normalize(mean=(0.485, 0.456, 0.406), std=(0.229, 0.224, 0.225))\n)",
+    "eval_transform": "Compose(\n    Resize(size=(160, 160), interpolation=bilinear, max_size=None, antialias=True)\n    ToTensor()\n    Normalize(mean=(0.485, 0.456, 0.406), std=(0.229, 0.224, 0.225))\n)",
+    "weights": "local file: ..\\resnet18-f37072fd.pth",
+    "fc": "torch.nn.Linear(512, 6), стандартна ініціалізація",
+    "trainable_modules": "layer4, fc",
+    "eval_modules_during_training": [
+      "conv1",
+      "bn1",
+      "layer1",
+      "layer2",
+      "layer3"
+    ],
+    "optimizer": "torch.optim.AdamW",
+    "weight_decay": 0.0001,
+    "lr_head": 0.003,
+    "lr_layer4": 0.0003,
+    "optimizer_param_groups": [
+      {
+        "name": "fc",
+        "n_params": 3078,
+        "lr": 0.003,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 0.0001,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": null,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "decoupled_weight_decay": true
+      },
+      {
+        "name": "layer4",
+        "n_params": 8393728,
+        "lr": 0.0003,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 0.0001,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": null,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "decoupled_weight_decay": true
+      }
+    ],
+    "loss": "CrossEntropyLoss() (mean)",
+    "bn_momentum": 0.1,
+    "bn_eps": 1e-05,
+    "train_loader": {
+      "batch_size": 32,
+      "shuffle": true,
+      "drop_last": false,
+      "num_workers": 0,
+      "generator": null,
+      "sampler": null
+    },
+    "eval_loader": {
+      "batch_size": 64,
+      "shuffle": false,
+      "num_workers": 0
+    },
+    "lr_scheduler": null,
+    "grad_clip": null,
+    "amp": false,
+    "label_smoothing": 0.0,
+    "class_weights": null,
+    "early_stopping": false,
+    "checkpoint_selection": false,
+    "classes": [
+      "buildings",
+      "forest",
+      "glacier",
+      "mountain",
+      "sea",
+      "street"
+    ]
+  },
+  "git": {
+    "commit": "000a43d6528f463891d28b40f153f75690a8435e",
+    "uncommitted_changes": true
+  },
+  "split_sha256": "8407b14dde8eca5816a9f3e34347be54ea19c4a9a35163cb2bf7507a045279d9",
+  "versions": {
+    "python": "3.12.5",
+    "torch": "2.15.0+cu132",
+    "torchvision": "0.29.2+cu132",
+    "numpy": "2.5.3",
+    "scikit_learn": "1.9.1",
+    "os": "Windows-11-10.0.26100-SP0"
+  },
+  "device": "cuda: NVIDIA GeForce RTX 3050 Laptop GPU",
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5300156706571579,
+      "val_macro_f1": 0.8797948351688767
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.18606895049413044,
+      "val_macro_f1": 0.9082046403493433
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.15051852121949197,
+      "val_macro_f1": 0.8982114485856315
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.10915071673691273,
+      "val_macro_f1": 0.8870109010477902
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.10046833083033561,
+      "val_macro_f1": 0.8820785259914867
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.09295265639511248,
+      "val_macro_f1": 0.8777488688977634
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.07049241141726573,
+      "val_macro_f1": 0.8978974922680306
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.05076381128902237,
+      "val_macro_f1": 0.9024067425712539
+    }
+  ],
+  "val_macro_f1_final": 0.9024067425712539,
+  "train_loss_final": 0.05076381128902237,
+  "train_time_s": 43.5796630998957
+}

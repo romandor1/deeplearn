@@ -1,0 +1,122 @@
+{
+  "split_sha256": "8407b14dde8eca5816a9f3e34347be54ea19c4a9a35163cb2bf7507a045279d9",
+  "effects": {
+    "F_scratch": 0.5707319598661055,
+    "F_frozen_mean": 0.8837912290195568,
+    "F_unfreeze_mean": 0.8889077020494002,
+    "R_frozen": 0.005067191101617796,
+    "R_unfreeze": 0.027166505498988802,
+    "R": 0.027166505498988802,
+    "delta_pre": 0.3130592691534513,
+    "delta_unf": 0.005116473029843416,
+    "delta_total": 0.3181757421832947,
+    "verdict_pre": "вартий перевірки, але не доведений (напрям: збільшення macro-F1)",
+    "verdict_unf": "не відрізняється від розкиду: результату немає"
+  },
+  "selection": {
+    "regime": "unfreeze",
+    "seed": 2,
+    "val_macro_f1": 0.9024067425712539,
+    "matches_model_file": true,
+    "choice_decided_by_noise": true
+  },
+  "val_reproduction": {
+    "class_agreement": 0.9993324432576769,
+    "max_abs_logit_diff": 0.012906074523925781
+  },
+  "test": {
+    "n": 1502,
+    "macro_f1": 0.9075188465916048,
+    "accuracy": 0.9054593874833555,
+    "se_accuracy": 0.007549335519018202,
+    "val_macro_f1_selected": 0.9024067425712539,
+    "test_minus_val": 0.005112104020350894
+  },
+  "confusion_matrix": [
+    [
+      195,
+      0,
+      1,
+      2,
+      2,
+      19
+    ],
+    [
+      0,
+      234,
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      225,
+      40,
+      11,
+      0
+    ],
+    [
+      0,
+      0,
+      30,
+      226,
+      5,
+      2
+    ],
+    [
+      1,
+      0,
+      3,
+      4,
+      246,
+      1
+    ],
+    [
+      16,
+      0,
+      1,
+      0,
+      0,
+      234
+    ]
+  ],
+  "errors": [
+    {
+      "file": "20179.jpg",
+      "true": "glacier",
+      "pred": "mountain",
+      "prob": 0.8283,
+      "count": 40
+    },
+    {
+      "file": "20093.jpg",
+      "true": "mountain",
+      "pred": "glacier",
+      "prob": 0.515,
+      "count": 30
+    },
+    {
+      "file": "20083.jpg",
+      "true": "buildings",
+      "pred": "street",
+      "prob": 0.6224,
+      "count": 19
+    },
+    {
+      "file": "20234.jpg",
+      "true": "street",
+      "pred": "buildings",
+      "prob": 0.9921,
+      "count": 16
+    },
+    {
+      "file": "20243.jpg",
+      "true": "glacier",
+      "pred": "sea",
+      "prob": 0.916,
+      "count": 11
+    }
+  ]
+}
