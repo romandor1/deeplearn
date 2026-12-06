@@ -1,0 +1,95 @@
+{
+  "split": [
+    {
+      "split": "train",
+      "n": 170884,
+      "fraud": 295,
+      "fraction": 0.0017263172678542169
+    },
+    {
+      "split": "validation",
+      "n": 56961,
+      "fraud": 98,
+      "fraction": 0.0017204754130018785
+    },
+    {
+      "split": "test",
+      "n": 56962,
+      "fraud": 99,
+      "fraction": 0.0017380007724447878
+    }
+  ],
+  "validation": {
+    "roc_auc": 0.97331771637308,
+    "average_precision": 0.7847274206415048,
+    "base_rate": 0.0017204754130018785,
+    "n_candidates": 55980,
+    "t_star": 0.031193900853395462,
+    "standard_0.5": {
+      "threshold": 0.5,
+      "TP": 71,
+      "FP": 9,
+      "FN": 27,
+      "TN": 56854,
+      "C": 279
+    },
+    "min_cost": {
+      "threshold": 0.031193900853395462,
+      "TP": 82,
+      "FP": 34,
+      "FN": 16,
+      "TN": 56829,
+      "C": 194
+    },
+    "all_negative": {
+      "threshold": null,
+      "TP": 0,
+      "FP": 0,
+      "FN": 98,
+      "TN": 56863,
+      "C": 980
+    }
+  },
+  "checks": {
+    "A": {
+      "ok": true,
+      "t": 0.4
+    },
+    "B": {
+      "ok": true,
+      "t": null
+    },
+    "C": {
+      "ok": true,
+      "t": 0.8
+    }
+  },
+  "test": {
+    "t_star": {
+      "threshold": 0.031193900853395462,
+      "TP": 80,
+      "FP": 43,
+      "FN": 19,
+      "TN": 56820,
+      "C": 233
+    },
+    "t_0.5": {
+      "threshold": 0.5,
+      "TP": 71,
+      "FP": 8,
+      "FN": 28,
+      "TN": 56855,
+      "C": 288
+    },
+    "precision": 0.6504065040650406,
+    "recall": 0.8080808080808081,
+    "precision_0.5": 0.8987341772151899,
+    "recall_0.5": 0.7171717171717171,
+    "n_fp": 43,
+    "n_fn": 19,
+    "fp_amount_median": 2.49,
+    "fn_amount_median": 33.76,
+    "fp_distance_median": 0.02499006688594818,
+    "fn_distance_median": 0.029118322068825364
+  }
+}

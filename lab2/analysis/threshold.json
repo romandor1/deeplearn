@@ -1,0 +1,14 @@
+{
+  "t_star": 0.031193900853395462,
+  "t_star_is_inf": false,
+  "t_star_hex": "0x1.ff14b40000000p-6",
+  "rule": "fraud if score >= t_star; C = 10*FN + FP; ties -> largest threshold",
+  "validation": {
+    "threshold": 0.031193900853395462,
+    "TP": 82,
+    "FP": 34,
+    "FN": 16,
+    "TN": 56829,
+    "C": 194
+  }
+}
